@@ -1,0 +1,15 @@
+{
+  "short_name": "Shyam Milk House",
+  "name": "Shyam Milk House - Pure Dairy & Daily Delivery",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#F4F1EA",
+  "theme_color": "#13466B",
+  "display": "standalone"
+}
