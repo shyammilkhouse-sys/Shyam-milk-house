@@ -1,0 +1,18 @@
+import { initializeApp } from "firebase/app";
+import { getAuth } from "firebase/auth";
+import { getFirestore } from "firebase/firestore";
+import { getStorage } from "firebase/storage";
+
+const firebaseConfig = {
+  apiKey: "यहाँ_अपनी_API_KEY_पेस्ट_करें",
+  authDomain: "यहाँ_अपना_AUTH_DOMAIN_पेस्ट_करें",
+  projectId: "यहाँ_अपना_PROJECT_ID_पेस्ट_करें",
+  storageBucket: "यहाँ_अपना_STORAGE_BUCKET_पेस्ट_करें",
+  messagingSenderId: "यहाँ_अपना_SENDER_ID_पेस्ट_करें",
+  appId: "यहाँ_अपना_APP_ID_पेस्ट_करें"
+};
+
+const app = initializeApp(firebaseConfig);
+export const auth = getAuth(app);
+export const db = getFirestore(app);
+export const storage = getStorage(app);
